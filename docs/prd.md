@@ -954,7 +954,7 @@ Benefits:
 - Right to export data
 - Right to delete account
 - Right to access data
-- Right to modify data
+- Right to modify data1
 
 ### 8.3 Compliance
 - GDPR compliant (data portability, right to deletion)
