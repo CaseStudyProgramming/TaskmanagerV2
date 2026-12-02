@@ -980,7 +980,7 @@ Benefits:
 - **API**: Postman/Newman, httpexpect
 - **Security**: OWASP ZAP, Snyk
 - **Performance**: Lighthouse, k6
-- **Runtime**: Bun (see dependencies.md for version requirements)
+- **Runtime**: Bun (see dependencies.md for version requirements)1
 
 ### 9.3 Test Categories
 - Unit tests (functions, components)
